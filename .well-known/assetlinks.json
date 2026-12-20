@@ -1,10 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.gatherdey.app",
-      "sha256_cert_fingerprints": ["REPLACE_WITH_YOUR_SHA256_FINGERPRINT"]
+      "sha256_cert_fingerprints": [
+        "EC:71:CB:8B:27:06:28:DD:DB:89:68:1F:80:05:56:57:A1:77:F8:21:3F:F2:F5:C6:DA:1B:35:D9:3F:A7:F6:07"
+      ]
     }
   }
 ]
